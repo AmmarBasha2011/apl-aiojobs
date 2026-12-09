@@ -3,7 +3,7 @@
  "package": "aiojobs",
  "version": "1.0.0",
  "title": "مكتبة aiojobs للغة APL",
- "description": "مكتبة aiojobs للغة APL. كلمات عربية للغة APL تلف حزمة aiojobs.",
+ "description": "جدولة المهام الخلفية غير المتزامنة بأسماء عربية: إنشاء المجدول وربطه بتطبيق aiohttp.",
  "entry": "aiojobs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
